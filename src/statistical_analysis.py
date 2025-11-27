@@ -108,7 +108,7 @@ def one_way_anova(conn, ind_var, dep_var, table):                               
     if p_val < 0.05:                                                                                                        #Message if a statistical difference is detected
         print("Statistical Difference Detected")
     else:                                                                                                                   #Message if a statistical difference is NOT detected
-        print("No significant variation Was found in any group")
+        print("No significant variation was found in any group")
 
 
 def tukey_post_hoc(conn, ind_var, dep_var, table):                                                                          #Takes sqlite3 connection, column of independant variable, column of dependant variable, table name
